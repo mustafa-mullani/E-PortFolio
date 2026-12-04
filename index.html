@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mullani Mustafa Shiraj – Python Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">M. M. Shiraj</a>
+  <nav aria-label="Main">
+    <a href="#projects" class="keep">Projects</a>
+    <a href="#certification">Certification</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact" id="navContact" hidden>Contact</a>
+    <button id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <h1>Mullani Mustafa Shiraj</h1>
+  <p class="lead">Certified Python developer. I build web tools that people can use by voice, in English, Hindi and Marathi.</p>
+  <div class="btns">
+    <a class="btn primary" href="#projects">See my project</a>
+    <a class="btn" href="#certification">View certification</a>
+  </div>
+  <div class="hero-grid">
+    <p class="lead" style="margin:0;font-size:17px">Try the demo on the right. It shows what my Hotel Event Management Voice Assistant does: you say one sentence, and the booking form fills itself in.</p>
+    <div class="demo" aria-live="polite">
+      <h3>Voice booking demo</h3>
+      <small>A simulation of the assistant. Pick a sentence to hear what it would understand.</small>
+      <div class="chips" role="group" aria-label="Sample sentences">
+        <button class="chip" type="button" data-i="0">English</button>
+        <button class="chip" type="button" data-i="1">हिन्दी</button>
+        <button class="chip" type="button" data-i="2">मराठी</button>
+      </div>
+      <div class="say" id="say"><b>Heard</b><span id="heard">Choose a language above.</span></div>
+      <div class="form">
+        <div class="full"><label>Event name<output id="f-name">–</output></label></div>
+        <div><label>Event type<output id="f-type">–</output></label></div>
+        <div><label>Guest capacity<output id="f-cap">–</output></label></div>
+        <div><label>Date<output id="f-date">–</output></label></div>
+        <div><label>Start – end<output id="f-time">–</output></label></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Project</h2>
+  <article class="project">
+    <div>
+      <h3>Hotel Event Management Voice Assistant</h3>
+      <p>A voice layer for a hotel event booking site. Guests speak instead of typing. The assistant listens, fills the booking form, opens the right menu and answers aloud.</p>
+      <p>It works in English, Hindi and Marathi, so guests can book in the language they speak at home.</p>
+      <div class="tags">
+        <span class="tag">JavaScript</span><span class="tag">Web Speech API</span><span class="tag">Speech synthesis</span><span class="tag">CSS</span><span class="tag">Python backend</span>
+      </div>
+      <div class="btns"><a class="btn primary" href="https://github.com/mustafa-mullani/Event-Management-System" target="_blank" rel="noopener">View on GitHub</a></div>
+    </div>
+    <ul class="feat">
+      <li><b>Fills the booking form</b>Reads event type, date, guest count, start and end time, event name and description from one sentence.</li>
+      <li><b>Understands three languages</b>Recognises Hindi and Marathi month names and event words such as शादी and वाढदिवस.</li>
+      <li><b>Chooses the menu</b>Opens the veg, chicken or mutton menu and selects dishes by name.</li>
+      <li><b>Speaks back</b>Confirms what it filled and asks the guest to check the values.</li>
+    </ul>
+  </article>
+  <article class="project">
+    <div>
+      <h3> EcoRide – Bicycle Rental Platform</h3>
+      <p>Developed a bicycle-sharing platform featuring station discovery and bicycle availability</p>
+      <p>Integrated interactive Google Maps station locations and bicycle rental workflows.
+</p>
+      <div class="tags">
+        <span class="tag">JavaScript</span><span class="tag">Web Speech API</span><span class="tag">Speech synthesis</span><span class="tag">CSS</span><span class="tag">Python backend</span>
+      </div>
+      <div class="btns"><a class="btn primary" href="https://github.com/mustafa-mullani/EcoRide" target="_blank" rel="noopener">View on GitHub</a></div>
+    </div>
+    
+  </article>
+</div></section>
+
+<section id="certification"><div class="wrap">
+  <div class="cert">
+    <div>
+      <h2>Python certification</h2>
+      <p>I passed the IT Specialist exam in Python, delivered by Pearson through Certiport. The certificate image is below.</p>
+    </div>
+    <dl>
+      <dt>Holder</dt><dd>Mullani Mustafa Shiraj</dd>
+      <dt>Certification</dt><dd>IT Specialist – Python</dd>
+      <dt>Awarded</dt><dd>26 November 2026</dd>
+      <dt>Valid for</dt><dd>5 years from issue</dd>
+      <dt>Certificate ID</dt><dd>wvqSC-H94r</dd>
+    </dl>
+    <figure class="certimg"><img alt="IT Specialist Python certificate awarded to Mullani Mustafa Shiraj on 26 November 2026" src="certificate.jpg"></figure>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>What I work with</h2>
+  <div class="skills">
+    <div class="skill"><h3>Python</h3><p>Certified by Pearson and used for the backend of my project.</p></div>
+    <div class="skill"><h3>JavaScript</h3><p>Browser logic, form handling and text matching.</p></div>
+    <div class="skill"><h3>HTML and CSS</h3><p>Responsive pages and accessible controls.</p></div>
+    <div class="skill"><h3>Voice interfaces</h3><p>Speech recognition and speech output in three languages.</p></div>
+  </div>
+</div></section>
+
+<section id="contact" hidden><div class="wrap">
+  <h2>Get in touch</h2>
+  <div class="links" id="links"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Mullani Mustafa Shiraj</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
